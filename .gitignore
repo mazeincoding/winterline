@@ -1,0 +1,11 @@
+build/
+dist/
+film/
+frames/
+.venv/
+__pycache__/
+*.blend*
+*.mp4
+*.m4s
+*.zip
+.DS_Store
